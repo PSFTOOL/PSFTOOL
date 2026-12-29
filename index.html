@@ -12,14 +12,43 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
 
+  html { scroll-behavior: smooth; }
+
   body {
     background: radial-gradient(circle at center, #0f2c4c 0%, #07162b 60%, #040b14 100%);
     color: #ffffff;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     text-align: center;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  .top-auth {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    z-index: 10;
+  }
+
+  .auth-btn {
+    background: linear-gradient(90deg, #00c8ff, #00e676);
+    color: #04110a;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    box-shadow: 0 0 18px rgba(0, 230, 130, 0.55);
+    transition: all 0.25s ease;
+    display: inline-block;
+  }
+
+  .auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(0, 230, 130, 0.9);
   }
 
   header {
@@ -37,12 +66,11 @@
   }
 
   main {
-    flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 40px 20px;
+    padding: 60px 20px 30px;
   }
 
   .welcome {
@@ -157,14 +185,114 @@
     border-color: #1de9b6;
   }
 
+  /* بخش پایین صفحه */
+  .more-section {
+    background: radial-gradient(circle at top, #2e1f5e 0%, #1a1236 45%, #0a0718 100%);
+    padding: 50px 20px 45px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .menu-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    max-width: 420px;
+    margin: 0 auto 38px;
+  }
+
+  .menu-btn {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 14px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-decoration: none;
+    backdrop-filter: blur(8px);
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  }
+
+  .menu-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(167, 139, 250, 0.8);
+    transform: translateY(-2px);
+  }
+
+  .menu-btn .left-icon {
+    position: absolute;
+    left: 20px;
+    font-size: 16px;
+    opacity: 0.9;
+  }
+
+  .stats-row {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .stat-card {
+    flex: 1;
+    min-width: 240px;
+    max-width: 330px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 14px;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.35);
+  }
+
+  .stat-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    color: #e2e8f0;
+    font-weight: 600;
+  }
+
+  .stat-left .s-icon {
+    font-size: 17px;
+    opacity: 0.9;
+  }
+
+  .stat-value {
+    font-size: 18px;
+    font-weight: 800;
+    color: #ffffff;
+  }
+
   @media (max-width: 600px) {
     .welcome { font-size: 28px; }
     .cards { gap: 12px; }
     .card { width: 140px; padding: 20px 10px; font-size: 14px; }
+    .top-auth { top: 10px; right: 10px; }
+    .auth-btn { padding: 8px 12px; font-size: 11px; }
+    .stat-card { min-width: 100%; }
   }
 </style>
 </head>
 <body>
+
+  <div class="top-auth">
+    <a href="http://localhost:4000/login.html" class="auth-btn">SIGN IN / SIGN UP</a>
+  </div>
 
   <header>
     <h1>ANDROID MOBILE SERVICE TOOL</h1>
@@ -175,7 +303,7 @@
     <p class="subtitle">Professional Android Device Service Software.</p>
     <p class="brands">Samsung | Xiaomi | Infinix | Tecno</p>
 
-    <a href="PSF-TOOL.zip" download class="download-btn">DOWNLOAD PSF TOOL</a>
+    <a href="https://github.com/PSFTOOL/PSFTOOL/releases/download/v1.0/PSF.TOOL.Setup.1.0.0.exe" class="download-btn">DOWNLOAD PSF TOOL</a>
 
     <p class="note">Free Download | Windows 11</p>
     <p class="official">Official Software Download Page</p>
@@ -193,6 +321,49 @@
     <div class="card">ADB Support</div>
     <div class="card">Fastboot</div>
     <div class="card">Firmware</div>
+  </section>
+
+  <section class="more-section">
+    <div class="menu-stack">
+      <a href="http://localhost:4000/login.html" class="menu-btn">
+        <span class="left-icon">➔</span> LOGIN
+      </a>
+
+      <a href="https://github.com/PSFTOOL/PSFTOOL/releases/download/v1.0/PSF.TOOL.Setup.1.0.0.exe" class="menu-btn">
+        <span class="left-icon">⬇</span> DOWNLOAD
+      </a>
+
+      <a href="#" class="menu-btn">
+        <span class="left-icon">⬇</span> SPEEDIFY VPN DOWNLOAD
+      </a>
+
+      <a href="#" class="menu-btn">
+        <span class="left-icon">🛒</span> BUY NOW
+      </a>
+
+      <a href="#" class="menu-btn">
+        <span class="left-icon">🛒</span> PLANS
+      </a>
+
+      <a href="#" class="menu-btn">
+        <span class="left-icon">📘</span> TUTORIALS
+      </a>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-left"><span class="s-icon">☁️</span> Downloads</div>
+        <div class="stat-value">295K+</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-left"><span class="s-icon">👥</span> Customers</div>
+        <div class="stat-value">7K+</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-left"><span class="s-icon">📱</span> Supported Models</div>
+        <div class="stat-value">4800+</div>
+      </div>
+    </div>
   </section>
 
 </body>
