@@ -4,138 +4,196 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PSF TOOL - Official Download</title>
-
 <style>
-* {
-    box-sizing: border-box;
-}
-
-body {
+  * {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #0b1020;
-    color: white;
-    text-align: center;
-}
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
 
-header {
-    padding: 25px;
-    background: #111a2e;
-    border-bottom: 1px solid #26344d;
-}
-
-.logo {
-    color: #00e6aa;
-    font-size: 34px;
-    font-weight: bold;
-}
-
-.hero {
-    padding: 90px 20px;
-}
-
-.hero h1 {
-    font-size: 42px;
-}
-
-.hero p {
-    color: #aab5ca;
-    line-height: 1.8;
-}
-
-.download {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 16px 35px;
-    background: #00c995;
-    color: #07131a;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 9px;
-}
-
-.download:hover {
-    background: #00efb0;
-}
-
-.features {
+  body {
+    background: radial-gradient(circle at center, #0f2c4c 0%, #07162b 60%, #040b14 100%);
+    color: #ffffff;
+    min-height: 100vh;
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+  }
+
+  header {
+    background: rgba(13, 34, 58, 0.8);
+    padding: 18px 20px;
+    border-bottom: 1px solid rgba(0, 255, 170, 0.15);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+
+  header h1 {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #e0f7fa;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
-    gap: 18px;
-    padding: 30px;
-}
+    padding: 40px 20px;
+  }
 
-.card {
-    background: #151f35;
-    padding: 25px;
-    width: 220px;
+  .welcome {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(0, 255, 180, 0.2);
+  }
+
+  .subtitle {
+    font-size: 16px;
+    color: #d0e6f5;
+    margin-bottom: 8px;
+  }
+
+  .brands {
+    font-size: 15px;
+    color: #9fc2db;
+    margin-bottom: 35px;
+  }
+
+  .download-btn {
+    background: linear-gradient(90deg, #1de9b6, #00e676);
+    color: #062b1e;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 16px 38px;
     border-radius: 12px;
-}
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    box-shadow: 0 0 25px rgba(0, 230, 130, 0.6);
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+  }
 
-.card h3 {
-    color: #00e6aa;
-}
+  .download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 35px rgba(0, 230, 130, 0.9);
+  }
 
-footer {
-    padding: 30px;
-    color: #8290a8;
-    border-top: 1px solid #26344d;
-}
+  .note {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #b8d4e8;
+  }
+
+  .official {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #90b4cc;
+  }
+
+  .whatsapp-btn {
+    margin-top: 25px;
+    background: #25D366;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 14px 34px;
+    border-radius: 12px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.5);
+    transition: all 0.3s ease;
+  }
+
+  .whatsapp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px rgba(37, 211, 102, 0.8);
+  }
+
+  .whatsapp-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: #ffffff;
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 30px 40px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: linear-gradient(180deg, rgba(30, 62, 98, 0.8), rgba(20, 42, 68, 0.9));
+    border: 1px solid rgba(29, 233, 182, 0.2);
+    border-radius: 12px;
+    width: 180px;
+    padding: 30px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1de9b6;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    cursor: pointer;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: #1de9b6;
+  }
+
+  @media (max-width: 600px) {
+    .welcome { font-size: 28px; }
+    .cards { gap: 12px; }
+    .card { width: 140px; padding: 20px 10px; font-size: 14px; }
+  }
 </style>
 </head>
-
 <body>
 
-<header>
-    <div class="logo">PSF TOOL</div>
-    <p>ANDROID MOBILE SERVICE TOOL</p>
-</header>
+  <header>
+    <h1>ANDROID MOBILE SERVICE TOOL</h1>
+  </header>
 
-<section class="hero">
-    <h1>Welcome to PSF TOOL</h1>
+  <main>
+    <h2 class="welcome">Welcome to PSF TOOL</h2>
+    <p class="subtitle">Professional Android Device Service Software.</p>
+    <p class="brands">Samsung | Xiaomi | Infinix | Tecno</p>
 
-    <p>
-        Professional Android Device Service Software.<br>
-        Samsung | Xiaomi | Infinix | Tecno
-    </p>
+    <a href="PSF-TOOL.zip" download class="download-btn">DOWNLOAD PSF TOOL</a>
 
-    <a class="download"
-       href="https://github.com/PSFTOOL/PSFTOOL/releases/latest">
-       DOWNLOAD PSF TOOL
+    <p class="note">Free Download | Windows 11</p>
+    <p class="official">Official Software Download Page</p>
+
+    <a href="https://wa.me/93781616866" target="_blank" class="whatsapp-btn">
+      <svg viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      WhatsApp Support
     </a>
+  </main>
 
-    <p>Free Download | Windows 11</p>
-    <p>Official Software Download Page</p>
-</section>
-
-<section class="features">
-
-    <div class="card">
-        <h3>Device Info</h3>
-        <p>Read Android device information.</p>
-    </div>
-
-    <div class="card">
-        <h3>ADB Support</h3>
-        <p>Manage connected Android devices.</p>
-    </div>
-
-    <div class="card">
-        <h3>Fastboot</h3>
-        <p>Detect devices in Fastboot mode.</p>
-    </div>
-
-    <div class="card">
-        <h3>Firmware</h3>
-        <p>Official firmware service tools.</p>
-    </div>
-
-</section>
-
-<footer>
-    PSF TOOL © 2026 | All Rights Reserved
-</footer>
+  <section class="cards">
+    <div class="card">Device Info</div>
+    <div class="card">ADB Support</div>
+    <div class="card">Fastboot</div>
+    <div class="card">Firmware</div>
+  </section>
 
 </body>
 </html>
